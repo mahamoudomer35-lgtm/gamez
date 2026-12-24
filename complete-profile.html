@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GameZ | إكمال الملف</title><link rel="stylesheet" href="css/style.css"></head>
+<body><main id="app"><form class="card narrow"><h1>أكمل ملفك</h1><p id="ok" class="muted"></p><label>الاسم الأول<input id="first" required maxlength="40"></label><label>اسم العائلة<input id="last" required maxlength="40"></label><label>اسم المستخدم<input id="username" required pattern="[a-z0-9_]{3,20}" dir="ltr"><small class="muted">3 إلى 20: أحرف إنجليزية صغيرة أو أرقام أو _</small></label><label>الدولة<select id="country" required></select></label><label>الهاتف (اختياري)<input id="phone" type="tel" maxlength="20"></label><label>الصورة (اختيارية)<input id="photo" type="file" accept="image/png,image/jpeg,image/webp"></label><button>حفظ الملف</button><p id="msg" role="alert"></p></form></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.453.0/dist/umd/lucide.min.js"></script>
+<script src="js/config.js"></script><script src="js/app.js"></script><script src="js/complete.js"></script></body></html>

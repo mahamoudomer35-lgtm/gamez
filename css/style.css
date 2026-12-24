@@ -1,0 +1,18 @@
+:root{--bg:#10111B;--p:#8057F5;--b:#36B9F6;--t:#fff;--m:#9a9cab;--s:#181a28;--l:#2a2d40}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.6 system-ui,sans-serif;display:flex;flex-direction:row-reverse;min-height:100vh}
+nav{width:210px;background:var(--s);border-right:1px solid var(--l);padding:16px 10px;display:flex;flex-direction:column;gap:6px}
+nav a,nav button{display:flex;gap:10px;align-items:center;padding:10px;background:none;color:var(--t);border-radius:8px;text-decoration:none}
+nav a:hover,nav button:hover{background:var(--l)}
+main{flex:1;padding:24px;min-width:0}a{color:var(--b)}h1{margin-top:0}
+.card{background:var(--s);border:1px solid var(--l);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.narrow{max-width:420px;margin:auto}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:16px}
+label{display:flex;flex-direction:column;gap:4px}.row,label.row{display:flex;flex-direction:row;flex-wrap:wrap;gap:8px;align-items:center}
+input,select{font:inherit;background:var(--bg);color:var(--t);border:1px solid var(--l);border-radius:8px;padding:9px;width:100%}input[type=checkbox]{width:auto}
+button{font:inherit;cursor:pointer;background:var(--p);color:var(--t);border:0;border-radius:8px;padding:9px 16px;display:inline-flex;gap:8px;justify-content:center;align-items:center}
+button:disabled{opacity:.5;cursor:default}button.ghost{background:var(--l)}button.danger{background:#b83a4b}
+:focus-visible{outline:2px solid var(--b)}.muted{color:var(--m)}#msg{color:var(--b);margin:0}.pw{display:flex;gap:6px}svg{width:20px;height:20px;flex:none}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--p);display:inline-grid;place-items:center;object-fit:cover;font-weight:700;flex:none}
+.cover{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+ul{list-style:none;padding:0}li{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid var(--l)}.actions{margin-inline-start:auto;display:flex;gap:6px}
+@media(max-width:700px){body{flex-direction:column}nav{width:100%;flex-direction:row;justify-content:space-around;position:sticky;top:0;padding:6px}nav span{display:none}main{padding:16px}}
